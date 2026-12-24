@@ -6,7 +6,7 @@ Start with the [repository README](../README.md), then use this map.
 
 | Goal | Document |
 |------|----------|
-| Run the gateway locally in one command | [README — Run it in 30 seconds](../README.md#run-it-in-30-seconds) |
+| Run the gateway locally in one command | [README, Run it](../README.md#run-it) |
 | Understand local ports and example configs | [local-ports.md](local-ports.md) |
 | Register upstream MCP servers | [ADDING_UPSTREAMS.md](ADDING_UPSTREAMS.md) |
 | Contribute code (conventions, `make fmt`, definition of done) | [CONTRIBUTING.md](../CONTRIBUTING.md) |
